@@ -3,19 +3,17 @@
 </p>
 
 <h1 align="center">Hi 👋, I'm Ayoub Krimi</h1>
-<h3 align="center">🚀 Backend Developer | Golang • TypeScript • Python | Dabbling in 2D Game Dev with C/SDL</h3>
-
-<p align="center"><em>Turning ideas into scalable APIs, robust backends, and (lately) tiny games.</em></p>
+<h3 align="center">🚀 Backend Developer | Golang • TypeScript • Python | Exploring Cybersecurity & Agentic AI</h3>
+<p align="center"><em>Building scalable backends, exploring cybersecurity fundamentals, and experimenting with AI agents.</em></p>
 
 ---
 
 ## 👨‍💻 About Me
 
 * 🔭 **Currently working on:** Backend & event-driven features for **POSIFY**, a parking-management platform, as a freelance developer at **Asteroidea** (Go, PostgreSQL, NATS)
-* 🎮 **Also building:** Small 2D games in **C** with **SDL2 / SDL3**
-* 🌱 **Learning:** System Design · Distributed Systems · Microservices · Game Dev fundamentals
-* 💡 **Ask me about:** Golang, NATS, PostgreSQL, React/TypeScript, Python, Django, SDL2/SDL3 in C
-* ✍️ **Writing:** [LinkedIn Articles](https://www.linkedin.com/in/ayoub-krimi/)
+* 🔐 **Exploring:** Cybersecurity fundamentals, networking, Linux security, and system hardening
+* 🤖 **Learning:** LangGraph, Agentic AI, LLM-powered workflows · System Design · Distributed Systems · Microservices
+* 💡 **Ask me about:** Golang, NATS, PostgreSQL, React/TypeScript, Python, Django, LangGraph* ✍️ **Writing:** [LinkedIn Articles](https://www.linkedin.com/in/ayoub-krimi/)
 * ⚡ **Fun Fact:** I can type at a speed of **100 words per minute!**
 
 ---
@@ -108,7 +106,7 @@
 <p align="center" style="max-width:480px">
   • <strong>POSIFY</strong> — event-driven parking-management platform (Go, NATS, PostgreSQL, React) built for Asteroidea; started as my final-year internship, now an ongoing freelance engagement<br/>
   • <strong>kriminoDB</strong> — experiments with gossip & distributed systems (personal repo)<br/>
-  • 🎮 2D game dev experiments in <strong>C</strong> with <strong>SDL2 / SDL3</strong>
+  • 🔐 Exploring <strong>Cybersecurity fundamentals</strong> and experimenting with <strong>LangGraph</strong> for agentic AI workflows
 </p>
 
 <p align="center" style="font-size:0.9rem; color:#6b7280; max-width:400px">
@@ -137,7 +135,7 @@
   <summary>📚 <b>More About Me</b></summary>
 
 * 🎓 Computer Science graduate from ISI Ariana, Tunisia
-* 💬 Always happy to talk backend, distributed systems, and (increasingly) game dev
+* 💬 Always happy to talk backend engineering, distributed systems, cybersecurity, and agentic AI
 * 🏆 Love to participate in coding challenges
 
 </details>
