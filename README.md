@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://linkedin.com/in/ayoub-krimi"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square"/></a>
-  <a href="https://twitter.com/ayoub_krimi"><img alt="Twitter" src="https://img.shields.io/badge/Twitter-1DA1F2?style=flat-square"/></a>
+  <a href="https://twitter.com/ayoub_krimino"><img alt="Twitter" src="https://img.shields.io/badge/Twitter-1DA1F2?style=flat-square"/></a>
   <a href="https://stackoverflow.com/users/17779958"><img alt="Stack Overflow" src="https://img.shields.io/badge/Stack%20Overflow-F48024?style=flat-square"/></a>
   <a href="https://www.hackerrank.com/ayoub_krimi14"><img alt="HackerRank" src="https://img.shields.io/badge/HackerRank-2EC866?style=flat-square"/></a>
   <a href="https://codeforces.com/profile/ayoub.krimi14"><img alt="Codeforces" src="https://img.shields.io/badge/Codeforces-1F8ACB?style=flat-square"/></a>
